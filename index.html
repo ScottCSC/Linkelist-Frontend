@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista Enlazada Interactiva</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Lista Enlazada Interactiva</h2>
+
+        <!-- Instrucciones de Uso -->
+        <div class="alert alert-info" role="alert">
+            <strong>Cómo usar:</strong>
+            <ul>
+                <li>Ingrese el valor del nodo en el primer campo.</li>
+                <li>Ingrese una posición opcional (sin negativos). Si no se especifica, el nodo se agrega al final.</li>
+                <li>Presione el botón <strong>"Agregar Nodo"</strong> para añadirlo a la lista.</li>
+                <li>Puede reorganizar los nodos arrastrándolos y soltándolos.</li>
+                <li>Para eliminar un nodo, haga clic en el botón <strong>"Eliminar"</strong> dentro del nodo.</li>
+            </ul>
+        </div>
+
+        <!-- Formulario -->
+        <div class="form-group d-flex justify-content-center">
+            <input type="text" id="nodeValue" class="form-control w-50 me-2" placeholder="Valor del nodo">
+            <input type="number" id="positionValue" class="form-control w-25 me-2" placeholder="Posición (opcional)"
+                min="0">
+            <button class="btn btn-primary" onclick="addNode()">Agregar Nodo</button>
+        </div>
+
+        <!-- Área de Visualización de la Lista -->
+        <div class="linked-list mt-4 p-3 bg-light border rounded" id="linkedListDisplay">
+            <!-- Los nodos se mostrarán aquí -->
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.14.0/Sortable.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

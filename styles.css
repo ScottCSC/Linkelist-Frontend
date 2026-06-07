@@ -1,0 +1,98 @@
+/* Estilos generales para el cuerpo de la página */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #eef2f7;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Estilos para el contenedor principal */
+.container {
+    max-width: 800px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+/* Estilos para la lista enlazada */
+.linked-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: flex-start;
+}
+
+/* Estilos para cada nodo de la lista */
+.node {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-flex;
+    align-items: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+    cursor: pointer;
+}
+
+/* Efecto al pasar el ratón sobre un nodo */
+.node:hover {
+    transform: translateY(-5px);
+}
+
+/* Estilos para el botón de eliminar dentro de un nodo */
+.node .delete-btn {
+    background-color: #dc3545;
+    color: white;
+    font-size: 12px;
+    padding: 2px 8px;
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+    margin-left: 10px;
+    transition: background-color 0.3s;
+}
+
+/* Efecto al pasar el ratón sobre el botón de eliminar */
+.node .delete-btn:hover {
+    background-color: #b02a37;
+}
+
+/* Flecha que indica la dirección de la lista enlazada */
+.node:after {
+    content: '→';
+    color: #007bff;
+    font-size: 1.5rem;
+    position: absolute;
+    right: -25px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Eliminar la flecha del último nodo */
+.node:last-child:after {
+    content: '';
+}
+
+/* Estilos para el nodo mientras se arrastra */
+.node.dragging {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    cursor: grabbing;
+}
+
+/* Estilo especial para el último nodo */
+.node.last-node {
+    background-color: #28a745;
+    color: white;
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.5);
+    transform: scale(1.05);
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.node.last-node:hover {
+    background-color: #218838;
+    transform: scale(1.1);
+}
